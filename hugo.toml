@@ -1,0 +1,9 @@
+baseURL = "https://lovely-cocada-93a6ef.netlify.app"
+title = "JINZSTUDIO"
+theme = "PaperMod"
+[pagination]
+  pagerSize = 5
+
+# PaperMod 常用输出
+[outputs]
+home = ["HTML", "RSS", "JSON"]
